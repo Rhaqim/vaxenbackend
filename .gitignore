@@ -1,0 +1,45 @@
+# Binaries for programs and plugins
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Vendor directory
+/vendor/
+
+# Logs
+*.log
+*.log.*
+
+# Environment files
+.env
+
+# IDE files
+.idea/
+.vscode/
+
+# macOS files
+.DS_Store
+
+# Dependency directories
+node_modules/
+
+# Build directories
+bin/
+obj/
+
+# Database files
+*.db
+*.sqlite
+
+# Docker
+*.pid
+docker-compose.override.yml
+
+# Config files
+config.*.yaml
+config.*.yml
+config.*.json
+config.*.toml
